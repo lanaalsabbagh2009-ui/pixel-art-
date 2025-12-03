@@ -1,0 +1,36 @@
+.row{
+    display: table-row;
+}
+.pixel{
+    display: table-cell;
+    width: 40px;
+    height: 40px;
+    background-color: aqua;
+    border: 1px solid black;
+}
+#art{
+    display: table;
+    background-color: black;
+    border: 5px solid black;
+}
+#pen{
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    display: inline-block;
+}
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+#brown{
+    background-color: brown;
+}
+#yellow{
+    background-color: yellow;
+}
+#green{
+    background-color: green;
+}
